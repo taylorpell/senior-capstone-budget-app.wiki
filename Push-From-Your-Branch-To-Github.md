@@ -12,4 +12,4 @@
 
 - `git push -u origin *yourBranchName*`
 
-## If there are any conflicts please follow the resolution steps from 
+## If there are any conflicts please follow the resolution steps from <https://github.com/lilbitupset/senior-capstone-budget-app/wiki/Update-Your-Branch-with-Master>
